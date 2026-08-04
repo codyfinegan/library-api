@@ -1,0 +1,10 @@
+{
+	frankenphp
+}
+
+{$SERVER_NAME:api.library.test} {
+	root * /app/public
+	encode zstd br gzip
+	php_server
+	tls internal
+}
